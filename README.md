@@ -308,7 +308,7 @@ Publishing real-world projects on GitHub to build a strong, freelance-ready port
   &nbsp;&nbsp;
   <img src="https://img.shields.io/github/followers/Charan-Code600?label=FOLLOWERS&style=for-the-badge&color=FFB800&labelColor=1a1a2e" height="500" />
   &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/REPOSITORIES-22-FFB800?style=for-the-badge&labelColor=1a1a2e" height="500" />
+  <img src="https://img.shields.io/badge/REPOSITORIES-25-FFB800?style=for-the-badge&labelColor=1a1a2e" height="500" />
 </p>
 
 <div align="center">
